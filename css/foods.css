@@ -1,0 +1,19 @@
+body { font-family: 'Poppins', sans-serif; background-color: #f8f9fa; }
+
+
+.category-link { text-decoration: none; color: #444; display: block; padding: 10px; border-radius: 8px; transition: 0.3s; }
+
+.category-link:hover, .category-link.active { background-color: #ffc107; color: #000; font-weight: 600; }
+
+.food-card { border: none; border-radius: 15px; transition: transform 0.2s; overflow: hidden; }
+
+.food-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+
+.btn-add { border-radius: 50px; padding: 5px 20px; font-weight: 600; }
+
+.cart-container { position: sticky; top: 20px; border-radius: 15px; background: white; padding: 20px; }
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
